@@ -820,3 +820,159 @@ document.getElementById("formReserva")
 
 </body>
 </html>
+<!-- PARTE 16: IDENTIDAD VISUAL -->
+
+<script>
+(function(){
+
+"use strict";
+
+const estilo = document.createElement("style");
+
+estilo.textContent = `
+.portada{
+ background:
+ linear-gradient(
+  90deg,
+  rgba(16,9,22,.80),
+  rgba(16,9,22,.35)
+ ),
+ url("imagenes/salon-nachita.jpg")
+ center/cover;
+}
+
+.portada .logo{
+ width:230px;
+ height:230px;
+ object-fit:contain;
+ border-radius:50%;
+ border:2px solid #ffb8df;
+ box-shadow:
+  0 0 15px #ff45c8,
+  0 0 35px #a855f7;
+}
+
+.firma-yb{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:10px;
+ padding:25px;
+ margin:20px auto;
+ max-width:320px;
+ border:1px solid #a855f7;
+ border-radius:25px;
+ background:#191020;
+ box-shadow:0 0 20px #a855f744;
+ color:#c49aff;
+ text-align:center;
+}
+
+.firma-yb .lumi{
+ width:120px;
+ height:auto;
+ filter:drop-shadow(0 0 10px #a855f7);
+}
+
+.firma-yb .logo-creador{
+ width:100px;
+ height:auto;
+ filter:drop-shadow(0 0 8px #ff45c8);
+}
+
+.firma-yb strong{
+ font-family:Georgia,serif;
+ font-size:22px;
+ color:#c49aff;
+ text-shadow:0 0 10px #a855f7;
+}
+
+.firma-yb small{
+ color:#ffb8df;
+ font-size:12px;
+}
+
+@media(max-width:600px){
+
+ .portada .logo{
+  width:190px;
+  height:190px;
+ }
+
+ .firma-yb{
+  width:90%;
+ }
+
+}
+`;
+
+document.head.appendChild(estilo);
+
+const portada =
+ document.querySelector(".portada");
+
+if(portada){
+
+ const logo = portada.querySelector(".logo");
+
+ if(logo){
+
+  logo.onload = function(){
+   logo.hidden = false;
+  };
+
+  logo.src = "imagenes/logo-nachita.png";
+
+  logo.alt = "Nachita Estética ATF";
+
+ }
+
+}
+
+const pie = document.querySelector("footer");
+
+if(pie){
+
+ const firma = document.createElement("div");
+
+ firma.className = "firma-yb";
+
+ firma.innerHTML = `
+
+ <img class="lumi"
+  src="imagenes/mini-lumi.png"
+  alt="Mini Lumi"
+  onerror="this.hidden=true">
+
+ <img class="logo-creador"
+  src="imagenes/logo-creador-yb.png"
+  alt="Creador Y.B."
+  onerror="this.hidden=true">
+
+ <strong>☾ Creador Y.B. ✦</strong>
+
+ <small>Diseño y desarrollo digital</small>
+
+ <small>Con la asistencia de Lumi</small>
+
+ <small>♡ Creado con dedicación y magia ♡</small>
+
+ `;
+
+ pie.appendChild(firma);
+
+ const derechos = document.createElement("p");
+
+ derechos.textContent =
+ "© "+new Date().getFullYear()+
+ " Nachita Estética ATF";
+
+ pie.appendChild(derechos);
+
+}
+
+})();
+</script>
+</body>
+</html>
