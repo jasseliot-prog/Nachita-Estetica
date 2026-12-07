@@ -56,6 +56,11 @@
         display:block;width:100%;height:auto;
       }`;
     document.head.appendChild(estilo);
+    const promoAntigua = document.getElementById("promociones");
+if (promoAntigua) promoAntigua.style.display = "none";
+document.querySelectorAll('a[href="#promociones"]').forEach(a => {
+  a.href = "#servicios";
+});
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",iniciar);
   else iniciar();
