@@ -9,7 +9,8 @@
       ["Lifting de pestañas", "lifting.webp", destacados + "18071318510773596/"],
       ["Maquillaje", "maquillaje.webp", destacados + "18149662750527639/"],
       ["Limpieza facial", "limpieza-facial.webp", destacados + "18140190235608977/"],
-      ["Masajes", "masajes.webp", instagram + "nachita_estetica_atf/"]
+      ["Masajes", "masajes.webp", instagram + "nachita_estetica_atf/"],
+["Mis certificados", "certificados.webp", destacados + "17954773068229046/"]
     ];
     let seccion = document.getElementById("servicios");
     if (!seccion) {
