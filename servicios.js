@@ -10,7 +10,8 @@
       ["Maquillaje", "maquillaje.webp", destacados + "18149662750527639/"],
       ["Limpieza facial", "limpieza-facial.webp", destacados + "18140190235608977/"],
       ["Masajes", "masajes.webp", instagram + "nachita_estetica_atf/"],
-["Mis certificados", "certificados.webp", destacados + "17954773068229046/"]
+["Mis certificados", "certificados.webp", destacados + "17954773068229046/"],
+["Promociones especiales", "promociones.webp", destacados + "18112328174338155/"]
     ];
     let seccion = document.getElementById("servicios");
     if (!seccion) {
